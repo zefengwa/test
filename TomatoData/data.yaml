@@ -1,0 +1,5 @@
+train: D:\BaiduNetdiskDownload\TomatoDetection\TomatoDetection\datasets\TomatoData\train
+val: D:\BaiduNetdiskDownload\TomatoDetection\TomatoDetection\datasets\TomatoData\val
+
+nc: 2
+names: ['Riped', 'UnRiped']
